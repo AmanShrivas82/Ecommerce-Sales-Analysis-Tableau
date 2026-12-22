@@ -44,4 +44,4 @@ Aman Shrivas
 Aspiring Data Analyst | SQL | Excel | Python | Power BI | Tableau
 
 Profile 
- https://github.com/AmanShrivas82/Ecommerce-Sales-Analysis-Tableau/commits?author=AmanShrivas82
+ https://github.com/AmanShrivas82
