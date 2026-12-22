@@ -36,6 +36,8 @@ This project focuses on analyzing e-commerce sales data using Tableau to identif
 - Analyzing business performance
 - Communicating insights through data visualization
 
+Project Link https://github.com/AmanShrivas82/Ecommerce-Sales-Analysis-Tableau/blob/main/E-Commerce%20Sales%20Tableau%20Project.twb
+
 ## Author
 Aman Shrivas
 
